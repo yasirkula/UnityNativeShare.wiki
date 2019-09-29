@@ -7,7 +7,7 @@
 
 ```xml
 <provider
-  android:name="com.yasirkula.unity.UnitySSContentProvider"
+  android:name="com.yasirkula.unity.NativeShareContentProvider"
   android:authorities="MY_UNIQUE_AUTHORITY"
   android:exported="false"
   android:grantUriPermissions="true" />
