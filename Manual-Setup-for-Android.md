@@ -15,7 +15,7 @@
 
 Here, you should change **MY_UNIQUE_AUTHORITY** with a **unique string**. That is important because two apps with the same **android:authorities** string in their `<provider>` tag can't be installed on the same device. Just make it something unique, like your bundle identifier, if you like. For example:
 
-![AndroidManifest](https://github.com/yasirkula/UnityNativeShare/blob/master/screenshots/AndroidManifest.png)
+![AndroidManifest](https://github.com/yasirkula/UnityNativeShare/blob/master/.github/screenshots/AndroidManifest.png)
 
 To verify this step, you can check the contents of *Temp/StagingArea/AndroidManifest.xml* to see if the *<provider ... />* is still there **after** building your project to Android.
 
