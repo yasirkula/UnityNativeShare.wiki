@@ -6,6 +6,7 @@
 - inside the `<application>...</application>` tag of your AndroidManifest, insert the following code snippet:
 
 ```xml
+<activity android:name=".NativeShareCustomShareDialogActivity" android:theme="@style/Theme.NativeShareTransparent" />
 <provider
   android:name="com.yasirkula.unity.NativeShareContentProvider"
   android:authorities="MY_UNIQUE_AUTHORITY"
