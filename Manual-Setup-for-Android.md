@@ -18,6 +18,4 @@ Here, you should change **MY_UNIQUE_AUTHORITY** with a **unique string**. That i
 
 ![AndroidManifest](https://github.com/yasirkula/UnityNativeShare/blob/master/.github/screenshots/AndroidManifest.png)
 
-To verify this step, you can check the contents of *Temp/StagingArea/AndroidManifest.xml* to see if the *<provider ... />* is still there **after** building your project to Android.
-
 **NOTE:** if you are also using the [NativeCamera](https://github.com/yasirkula/UnityNativeCamera/) plugin, make sure that each plugin's provider has a different **android:authorities** string.
