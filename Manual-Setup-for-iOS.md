@@ -1,4 +1,4 @@
-- set the value of **ENABLED** to *false* in *Plugins/NativeShare/Editor/NSPostProcessBuild.cs*
+- set the value of **Automated Setup** to *false* at *Project Settings/yasirkula/Native Share*
 - build your project
 - enter a **Photo Library Usage Description** in Xcode (in case user decides to save the shared media to Photos)
 
